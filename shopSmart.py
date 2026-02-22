@@ -25,11 +25,15 @@ import shop
 
 
 def shopSmart(orderList, fruitShops):
-    """
-        orderList: List of (fruit, numPound) tuples
-        fruitShops: List of FruitShops
-    """
-    "*** YOUR CODE HERE ***"
+    total = 10000000
+    temp=0.0
+    mini_shop = None
+    for i in fruitShops:
+        temp=i.getPriceOfOrder(orderList)
+        if temp<total: 
+            total = temp 
+            mini_shop=i
+    return mini_shop
     return None
 
 
