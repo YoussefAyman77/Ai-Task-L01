@@ -34,7 +34,6 @@ def shopSmart(orderList, fruitShops):
             total = temp 
             mini_shop=i
     return mini_shop
-    return None
 
 
 if __name__ == '__main__':
